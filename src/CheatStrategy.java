@@ -1,5 +1,16 @@
+/**
+ * looks at player's move and always chooses
+ * winning counter move
+ */
+
 
 class CheatStrategy implements Strategy {
+
+    /**
+     * returns the winning move against player's choice
+     * @param playerMove
+     * @return
+     */
 
     @Override
     public String getMove(String playerMove){

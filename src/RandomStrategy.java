@@ -1,3 +1,8 @@
+/**
+ * selects rock, paper or scissors with equal
+ * probability using a random number generator
+ */
+
 public class RandomStrategy implements Strategy
 {
 

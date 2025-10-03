@@ -3,7 +3,17 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.util.Random;
 
+/**
+ * main jframe GUI for the game
+ * displays buttons for player input, stats field,
+ * and a scrollable text area showing results
+ */
+
 public class RPSFrame extends JFrame{
+
+    /**
+     * initializes all panels, buttons, and statistics
+     */
 
     JPanel mainPnl;
     JPanel buttonPnl;
@@ -113,6 +123,9 @@ public class RPSFrame extends JFrame{
 
     }
 
+    /**
+     * builds central results panel with Jtextarea inside scroll pane
+     */
     public void createDisplayPanel(){
 
         displayPnl = new JPanel();
@@ -121,6 +134,10 @@ public class RPSFrame extends JFrame{
         displayPnl.add(resultsSroller);
 
     }
+
+    /**
+     * builds bottom stats panel with labels
+     */
 
     public void createStatsPanel(){
 
@@ -138,14 +155,18 @@ public class RPSFrame extends JFrame{
        tieTf = new JTextField(3);
        playWinTf.setText(0 + "");
        statsPnl.add(compWinLbl);
-       statsPnl.add(playWinLbl);
-       statsPnl.add(tieLbl);
-       statsPnl.add(playWinTf);
-       statsPnl.add(tieTf);
        statsPnl.add(compWinTf);
+       statsPnl.add(playWinLbl);
+       statsPnl.add(playWinTf);
+       statsPnl.add(tieLbl);
+       statsPnl.add(tieTf);
 
 
     }
+
+    /**
+     * builds top panel with all four buttons
+     */
 
 
     public void createButtonPanel(){
@@ -187,6 +208,13 @@ public class RPSFrame extends JFrame{
          buttonPnl.add(quitBtn);
 
     }
+
+    /**
+     * randomly chooses and executes one of the strategies
+     * to get computer's move
+     * @param playerMove
+     * @return computer's move
+     */
 
     public String getComputerMove(String playerMove){
 
@@ -249,6 +277,11 @@ public class RPSFrame extends JFrame{
         return computerMove;
     }
 
+    /**
+     * resolves one round of play and compares moves, updates
+     * stats
+     * @param playerMove
+     */
 
 
 
